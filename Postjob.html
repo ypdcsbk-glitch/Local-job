@@ -1,0 +1,107 @@
+
+<div id="pg-post" class="page">
+  <div class="container section">
+    <div class="form-wrap">
+      <div class="text-center" style="margin-bottom:40px">
+        <div class="badge badge-purple" style="margin-bottom:12px">For Employers</div>
+        <h1 style="font-size:2.2rem;margin-bottom:12px">Post a Job</h1>
+        <p style="color:var(--text2)">Reach thousands of qualified local candidates instantly</p>
+      </div>
+      <div class="form-card" id="post-form">
+        <div class="form-grid-2">
+          <div>
+            <label class="form-label">Job Title *</label>
+            <input class="form-input" id="p-title" type="text" placeholder="e.g. Senior Software Engineer"/>
+          </div>
+          <div>
+            <label class="form-label">Company Name *</label>
+            <input class="form-input" id="p-company" type="text" placeholder="e.g. Acme Corp"/>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div>
+            <label class="form-label">Location</label>
+            <input class="form-input" id="p-loc" type="text" placeholder="e.g. San Jose, CA"/>
+          </div>
+          <div>
+            <label class="form-label">Salary Range</label>
+            <input class="form-input" id="p-salary" type="text" placeholder="e.g. $80k – $100k"/>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div>
+            <label class="form-label">Category</label>
+            <select class="form-select" id="p-cat">
+              <option value="">Select category</option>
+              <option>Technology</option><option>Healthcare</option><option>Education</option>
+              <option>Government</option><option>Sales</option><option>Marketing</option>
+              <option>Customer Service</option><option>Remote</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label">Job Type</label>
+            <select class="form-select" id="p-type">
+              <option value="">Select type</option>
+              <option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Job Description *</label>
+          <textarea class="form-textarea" id="p-desc" rows="5" placeholder="Describe the role, team culture, and what success looks like…"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Requirements</label>
+          <textarea class="form-textarea" id="p-req" rows="4" placeholder="List qualifications, must-have skills, experience needed…"></textarea>
+        </div>
+        <button class="btn btn-primary" onclick="submitJob()" style="width:100%;padding:16px;font-size:16px;justify-content:center">🚀 Post This Job</button>
+      </div>
+      <div class="success-state" id="post-success">
+        <div class="success-icon">🎉</div>
+        <h2 style="font-size:2rem;margin-bottom:14px">Job Posted!</h2>
+        <p style="color:var(--text2);margin-bottom:28px;max-width:400px;margin-left:auto;margin-right:auto">Your listing is now live. Qualified local candidates can discover and apply immediately.</p>
+        <button class="btn btn-primary" onclick="resetPostForm()" style="justify-content:center">Post Another Job</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ██████████████ FOOTER ██████████████ -->
+<div id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+          <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#7c6fea,#9b66f5);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:16px;color:#fff">L</div>
+          <span style="font-family:'Playfair Display',serif;font-weight:700;font-size:17px;color:var(--text2)">Local<span style="color:var(--accent)">Job</span></span>
+        </div>
+        <p class="footer-brand-p">Connecting local talent with local opportunity. Building stronger communities, one job at a time.</p>
+      </div>
+      <div>
+        <h4>For Job Seekers</h4>
+        <span class="footer-link" onclick="navigate('jobs')">Browse Jobs</span>
+        <span class="footer-link" onclick="navigate('categories')">Categories</span>
+        <span class="footer-link" onclick="navigate('saved')">Saved Jobs</span>
+        <span class="footer-link">Job Alerts</span>
+      </div>
+      <div>
+        <h4>For Employers</h4>
+        <span class="footer-link" onclick="navigate('post')">Post a Job</span>
+        <span class="footer-link">Employer Dashboard</span>
+        <span class="footer-link">Pricing</span>
+        <span class="footer-link">Success Stories</span>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <span class="footer-link" onclick="navigate('about')">About</span>
+        <span class="footer-link" onclick="navigate('contact')">Contact</span>
+        <span class="footer-link">Privacy Policy</span>
+        <span class="footer-link">Terms of Service</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+    
+    </div>
+  </div>
+</div>
+
+<script>

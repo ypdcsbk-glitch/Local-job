@@ -1,0 +1,78 @@
+
+<div id="pg-login" class="page">
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-logo">L</div>
+      <h2 style="text-align:center;font-size:1.5rem;margin-bottom:6px" id="auth-title">Welcome back</h2>
+      <p style="text-align:center;font-size:14px;color:var(--text3);margin-bottom:24px" id="auth-sub">Sign in to continue to LocalJob</p>
+      <div class="mode-tabs">
+        <button class="mode-tab active" id="tab-login" onclick="setAuthMode('login')">Sign In</button>
+        <button class="mode-tab" id="tab-register" onclick="setAuthMode('register')">Create Account</button>
+      </div>
+      <div class="role-grid">
+        <button class="role-btn active" id="role-seeker" onclick="setRole('seeker')">👤 Job Seeker</button>
+        <button class="role-btn" id="role-employer" onclick="setRole('employer')">🏢 Employer</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email address</label>
+        <input class="form-input" type="email" id="auth-email" placeholder="you@email.com"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input class="form-input" type="password" id="auth-pass" placeholder="••••••••"/>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px" id="remember-row">
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2);cursor:pointer"><input type="checkbox" style="accent-color:var(--accent)"/> Remember me</label>
+        <span class="forgot-link">Forgot password?</span>
+      </div>
+      <button class="btn btn-primary" onclick="doAuth()" style="width:100%;padding:14px;font-size:15px;justify-content:center" id="auth-submit">Sign In</button>
+      <div class="divider"><span>or continue with</span></div>
+      <div class="social-grid">
+        <button class="social-btn" onclick="toast('Connecting to Google…','info')">🔵 Google</button>
+        <button class="social-btn" onclick="toast('Connecting to GitHub…','info')">⚫ GitHub</button>
+      </div>
+      <p class="auth-switch">New to LocalJob? <span onclick="setAuthMode('register')">Create an account</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- ██████████████ FOOTER ██████████████ -->
+<div id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+          <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#7c6fea,#9b66f5);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:16px;color:#fff">L</div>
+          <span style="font-family:'Playfair Display',serif;font-weight:700;font-size:17px;color:var(--text2)">Local<span style="color:var(--accent)">Job</span></span>
+        </div>
+        <p class="footer-brand-p">Connecting local talent with local opportunity. Building stronger communities, one job at a time.</p>
+      </div>
+      <div>
+        <h4>For Job Seekers</h4>
+        <span class="footer-link" onclick="navigate('jobs')">Browse Jobs</span>
+        <span class="footer-link" onclick="navigate('categories')">Categories</span>
+        <span class="footer-link" onclick="navigate('saved')">Saved Jobs</span>
+        <span class="footer-link">Job Alerts</span>
+      </div>
+      <div>
+        <h4>For Employers</h4>
+        <span class="footer-link" onclick="navigate('post')">Post a Job</span>
+        <span class="footer-link">Employer Dashboard</span>
+        <span class="footer-link">Pricing</span>
+        <span class="footer-link">Success Stories</span>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <span class="footer-link" onclick="navigate('about')">About</span>
+        <span class="footer-link" onclick="navigate('contact')">Contact</span>
+        <span class="footer-link">Privacy Policy</span>
+        <span class="footer-link">Terms of Service</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+    
+    </div>
+  </div>
+</div>
+
+<script>
